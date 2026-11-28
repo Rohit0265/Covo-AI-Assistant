@@ -1,4 +1,4 @@
-# 🤖 Covo AI
+d# 🤖 Covo AI
 
 > **A full-stack, production-grade AI chat platform built on a microservices architecture.**  
 > Multi-model support · Real-time streaming · Razorpay billing · LangGraph agent workflows
